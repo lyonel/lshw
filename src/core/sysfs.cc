@@ -121,15 +121,6 @@ static string sysfs_getbustype(const string & path)
 }
 
 
-static string sysfstopci(const string & path)
-{
-  if (path.length() > strlen("XXXX:XX:XX.X"))
-    return "pci@" + path.substr(path.length() - strlen("XXXX:XX:XX.X"));
-  else
-    return "";
-}
-
-
 static string sysfstoide(const string & path)
 {
   if (path.substr(0, 3) == "ide")
@@ -144,7 +135,7 @@ static string sysfstobusinfo(const string & path)
   string bustype = sysfs_getbustype(path);
 
   if (bustype == "pci")
-    return sysfstopci(path);
+    return "pci@" + shortname(path);
 
   if (bustype == "ide")
     return sysfstoide(path);

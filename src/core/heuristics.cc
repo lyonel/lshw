@@ -32,7 +32,7 @@ string guessBusInfo(const string & info)
   }
 
                                                   // 2.6-style PCI
-  if(matches(info,"^[[:xdigit:]][[:xdigit:]][[:xdigit:]][[:xdigit:]]:[[:xdigit:]][[:xdigit:]]:[[:xdigit:]][[:xdigit:]]\\.[[:xdigit:]]$"))
+  if(matches(info,"^[[:xdigit:]]{4,8}:[[:xdigit:]]{2}:[[:xdigit:]]{2}\\.[[:xdigit:]]$"))
   {
     return "pci@" + info;
   }

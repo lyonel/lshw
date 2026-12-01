@@ -8,6 +8,7 @@
 #include <sys/types.h>
 #include <sys/stat.h>
 #include <fcntl.h>
+#include <limits.h>
 #include <stdint.h>
 #include <unistd.h>
 #include <stdio.h>
@@ -223,7 +224,7 @@ catalog;
 
 struct pci_dev
 {
-  u_int16_t domain;                               /* PCI domain (host bridge) */
+  unsigned int domain;                            /* PCI domain (host bridge) */
   u_int16_t bus;                                  /* Higher byte can select host bridges */
   u_int8_t dev, func;                             /* Device and function */
 
@@ -599,11 +600,11 @@ unsigned int pos)
 }
 
 
-static string pci_bushandle(u_int8_t bus, u_int16_t domain = 0)
+static string pci_bushandle(u_int8_t bus, unsigned int domain = 0)
 {
   char buffer[20];
 
-  if(domain == (u_int16_t)(-1))
+  if(domain == UINT_MAX)
     snprintf(buffer, sizeof(buffer), "%02x", bus);
   else
     snprintf(buffer, sizeof(buffer), "%04x:%02x", domain, bus);
@@ -615,11 +616,11 @@ static string pci_bushandle(u_int8_t bus, u_int16_t domain = 0)
 static string pci_handle(u_int16_t bus,
 u_int8_t dev,
 u_int8_t fct,
-u_int16_t domain = 0)
+unsigned int domain = 0)
 {
   char buffer[30];
 
-  if(domain == (u_int16_t)(-1))
+  if(domain == UINT_MAX)
     snprintf(buffer, sizeof(buffer), "PCI:%02x:%02x.%x", bus, dev, fct);
   else
     snprintf(buffer, sizeof(buffer), "PCI:%04x:%02x:%02x.%x", domain, bus, dev, fct);
@@ -1166,7 +1167,7 @@ bool scan_pci(hwNode & n)
         close(fd);
       }
 
-      sscanf(devices[i]->d_name, "%hx:%hx:%hhx.%hhx", &d.domain, &d.bus, &d.dev, &d.func);
+      sscanf(devices[i]->d_name, "%x:%hx:%hhx.%hhx", &d.domain, &d.bus, &d.dev, &d.func);
       sscanf(device_entry.vendor().c_str(), "%hx", &d.vendor_id);
       sscanf(device_entry.device().c_str(), "%hx", &d.device_id);
       hwNode *device = scan_pci_dev(d, n);
