@@ -40,7 +40,7 @@
 ../gui/engine.cc
 ../gui/print-gui.cc
 ../gui/stock.c
-../gui/interface.c
 ../gui/callbacks.c
 ../gui/gtk-lshw.c
 ../gui/support.c
+../gui/gtk-lshw.ui

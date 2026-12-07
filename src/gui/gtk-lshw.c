@@ -34,10 +34,10 @@ activate (GApplication *app,
 				GTK_DIALOG_MODAL,
 				GTK_MESSAGE_WARNING,
 				GTK_BUTTONS_NONE,
-				"Executing this program as a normal user will give incomplete and maybe erroneous information.");
+				_("Executing this program as a normal user will give incomplete and maybe erroneous information."));
     gtk_dialog_add_buttons(GTK_DIALOG(dialog),
-                                  "_Quit", GTK_RESPONSE_CANCEL,
-                                  "_Execute", GTK_RESPONSE_ACCEPT,
+                                  _("_Quit"), GTK_RESPONSE_CANCEL,
+                                  _("_Execute"), GTK_RESPONSE_ACCEPT,
                                   NULL);
 
     proceed = (gtk_dialog_run (GTK_DIALOG (dialog)) == GTK_RESPONSE_ACCEPT);

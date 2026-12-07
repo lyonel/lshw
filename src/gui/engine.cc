@@ -4,6 +4,7 @@
 #include "print-gui.h"
 #include "print.h"
 #include "osutils.h"
+#include "config.h"
 #include "options.h"
 
 #include <cstring>
@@ -22,11 +23,11 @@ extern "C"
 #include "support.h"
 };
 
-#define AUTOMATIC "automatic file format"
-#define LSHW_XML "lshw XML format (.lshw, .xml)"
-#define PLAIN_TEXT "plain text document (.text, .txt)"
-#define JSON "JavaScript Object Notation document (.json)"
-#define HTML "HTML document (.html, .htm)"
+#define AUTOMATIC _("automatic file format")
+#define LSHW_XML _("lshw XML format (.lshw, .xml)")
+#define PLAIN_TEXT _("plain text document (.text, .txt)")
+#define JSON _("JavaScript Object Notation document (.json)")
+#define HTML _("HTML document (.html, .htm)")
 
 #define YIELD()  while(gtk_events_pending()) gtk_main_iteration()
 
@@ -221,7 +222,7 @@ static void display(GtkWidget * mainwindow)
   gtk_text_buffer_set_text(buffer, "", -1);
 
   if(!displayed)
-    gtk_text_buffer_set_text(buffer, "Please select a node to display.", -1);
+    gtk_text_buffer_set_text(buffer, _("Please select a node to display."), -1);
   else
   {
     create_tags(buffer);
@@ -263,11 +264,11 @@ void refresh(GtkWidget *mainwindow)
   populate_sublist(list2, NULL);
   populate_sublist(list3, NULL);
   displayed = NULL;
-  gtk_text_buffer_set_text(gtk_text_view_get_buffer(GTK_TEXT_VIEW(description)), "scanning...", -1);
+  gtk_text_buffer_set_text(gtk_text_view_get_buffer(GTK_TEXT_VIEW(description)), _("scanning..."), -1);
 
   disable("output:sanitize");
   container = hwNode("container", hw::generic);
-  status("Scanning...");
+  status(_("Scanning..."));
   scan_system(computer);
   status(NULL);
   displayed = container.addChild(computer);
@@ -462,13 +463,13 @@ void save_as(GtkWidget *mainwindow)
   if(!computer)		// nothing to save
     return;
 
-  dialog = gtk_file_chooser_native_new ("Save hardware configuration",
+  dialog = gtk_file_chooser_native_new (_("Save hardware configuration"),
 				      GTK_WINDOW(mainwindow),
 				      GTK_FILE_CHOOSER_ACTION_SAVE,
-				      "_Save",
-				      "_Cancel");
+				      _("_Save"),
+				      _("_Cancel"));
   //gtk_file_chooser_set_do_overwrite_confirmation (GTK_FILE_CHOOSER (dialog), TRUE);
-  sanitize = gtk_check_button_new_with_label("Anonymize output");
+  sanitize = gtk_check_button_new_with_label(_("Anonymize output"));
   gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(sanitize), enabled("output:sanitize")?TRUE:FALSE);
   gtk_file_chooser_set_extra_widget(GTK_FILE_CHOOSER(dialog), sanitize);
 
