@@ -7,7 +7,7 @@
 msgid   ""
 msgstr  "Project-Id-Version: PACKAGE VERSION\n"
         "Report-Msgid-Bugs-To: \n"
-        "POT-Creation-Date: 2021-10-22 00:36-0600\n"
+        "POT-Creation-Date: 2026-12-07 06:27+0100\n"
         "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
         "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
         "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -108,7 +108,7 @@ msgstr  ""
 msgid   "Daughter Board"
 msgstr  ""
 
-#: ../core/dmi.cc:286 ../core/dmi.cc:1094
+#: ../core/dmi.cc:286 ../core/dmi.cc:1101
 msgid   "Motherboard"
 msgstr  ""
 
@@ -296,7 +296,7 @@ msgstr  ""
 msgid   "Pipeline burst"
 msgstr  ""
 
-#: ../core/dmi.cc:435 ../core/dmi.cc:608
+#: ../core/dmi.cc:435 ../core/dmi.cc:615
 msgid   "Synchronous"
 msgstr  ""
 
@@ -516,316 +516,316 @@ msgstr  ""
 msgid   " DDR2 FB-DIMM"
 msgstr  ""
 
-#: ../core/dmi.cc:600
+#: ../core/dmi.cc:607
 msgid   "Fast-paged"
 msgstr  ""
 
-#: ../core/dmi.cc:602
+#: ../core/dmi.cc:609
 msgid   "Static column"
 msgstr  ""
 
-#: ../core/dmi.cc:604
+#: ../core/dmi.cc:611
 msgid   "Pseudo-static"
 msgstr  ""
 
-#: ../core/dmi.cc:606
+#: ../core/dmi.cc:613
 msgid   "RAMBUS"
 msgstr  ""
 
-#: ../core/dmi.cc:610
+#: ../core/dmi.cc:617
 msgid   "CMOS"
 msgstr  ""
 
-#: ../core/dmi.cc:612
+#: ../core/dmi.cc:619
 msgid   "EDO"
 msgstr  ""
 
-#: ../core/dmi.cc:614
+#: ../core/dmi.cc:621
 msgid   "Window DRAM"
 msgstr  ""
 
-#: ../core/dmi.cc:616
+#: ../core/dmi.cc:623
 msgid   "Cache DRAM"
 msgstr  ""
 
-#: ../core/dmi.cc:618
+#: ../core/dmi.cc:625
 msgid   "Non-volatile"
 msgstr  ""
 
-#: ../core/dmi.cc:620
+#: ../core/dmi.cc:627
 msgid   "Registered (Buffered)"
 msgstr  ""
 
-#: ../core/dmi.cc:622
+#: ../core/dmi.cc:629
 msgid   "Unbuffered (Unregistered)"
 msgstr  ""
 
-#: ../core/dmi.cc:624
+#: ../core/dmi.cc:631
 msgid   "LRDIMM"
 msgstr  ""
 
-#: ../core/dmi.cc:637
+#: ../core/dmi.cc:644
 msgid   "Desktop Computer"
 msgstr  ""
 
-#: ../core/dmi.cc:638
+#: ../core/dmi.cc:645
 msgid   "Low Profile Desktop Computer"
 msgstr  ""
 
-#: ../core/dmi.cc:639
+#: ../core/dmi.cc:646
 msgid   "Pizza Box Computer"
 msgstr  ""
 
-#: ../core/dmi.cc:640
+#: ../core/dmi.cc:647
 msgid   "Mini Tower Computer"
 msgstr  ""
 
-#: ../core/dmi.cc:641
+#: ../core/dmi.cc:648
 msgid   "Tower Computer"
 msgstr  ""
 
-#: ../core/dmi.cc:642
+#: ../core/dmi.cc:649
 msgid   "Portable Computer"
 msgstr  ""
 
-#: ../core/dmi.cc:643
+#: ../core/dmi.cc:650
 msgid   "Laptop"
 msgstr  ""
 
-#: ../core/dmi.cc:644
+#: ../core/dmi.cc:651
 msgid   "Notebook"
 msgstr  ""
 
-#: ../core/dmi.cc:645
+#: ../core/dmi.cc:652
 msgid   "Hand Held Computer"
 msgstr  ""
 
-#: ../core/dmi.cc:646
+#: ../core/dmi.cc:653
 msgid   "Docking Station"
 msgstr  ""
 
-#: ../core/dmi.cc:647
+#: ../core/dmi.cc:654
 msgid   "All In One"
 msgstr  ""
 
-#: ../core/dmi.cc:648
+#: ../core/dmi.cc:655
 msgid   "Sub Notebook"
 msgstr  ""
 
-#: ../core/dmi.cc:649
+#: ../core/dmi.cc:656
 msgid   "Space-saving Computer"
 msgstr  ""
 
-#: ../core/dmi.cc:650
+#: ../core/dmi.cc:657
 msgid   "Lunch Box Computer"
 msgstr  ""
 
-#: ../core/dmi.cc:651
+#: ../core/dmi.cc:658
 msgid   "System"
 msgstr  ""
 
-#: ../core/dmi.cc:652
+#: ../core/dmi.cc:659
 msgid   "Expansion Chassis"
 msgstr  ""
 
-#: ../core/dmi.cc:653
+#: ../core/dmi.cc:660
 msgid   "Sub Chassis"
 msgstr  ""
 
-#: ../core/dmi.cc:654
+#: ../core/dmi.cc:661
 msgid   "Bus Expansion Chassis"
 msgstr  ""
 
-#: ../core/dmi.cc:655
+#: ../core/dmi.cc:662
 msgid   "Peripheral Chassis"
 msgstr  ""
 
-#: ../core/dmi.cc:656
+#: ../core/dmi.cc:663
 msgid   "RAID Chassis"
 msgstr  ""
 
-#: ../core/dmi.cc:657
+#: ../core/dmi.cc:664
 msgid   "Rack Mount Chassis"
 msgstr  ""
 
-#: ../core/dmi.cc:658
+#: ../core/dmi.cc:665
 msgid   "Sealed-case PC"
 msgstr  ""
 
-#: ../core/dmi.cc:659
+#: ../core/dmi.cc:666
 msgid   "Multi-system"
 msgstr  ""
 
-#: ../core/dmi.cc:660
+#: ../core/dmi.cc:667
 msgid   "Compact PCI"
 msgstr  ""
 
-#: ../core/dmi.cc:661
+#: ../core/dmi.cc:668
 msgid   "Advanced TCA"
 msgstr  ""
 
-#: ../core/dmi.cc:662
+#: ../core/dmi.cc:669
 msgid   "Blade"
 msgstr  ""
 
-#: ../core/dmi.cc:663
+#: ../core/dmi.cc:670
 msgid   "Blade enclosure"
 msgstr  ""
 
-#: ../core/dmi.cc:664
+#: ../core/dmi.cc:671
 msgid   "Tablet"
 msgstr  ""
 
-#: ../core/dmi.cc:665
+#: ../core/dmi.cc:672
 msgid   "Convertible"
 msgstr  ""
 
-#: ../core/dmi.cc:666
+#: ../core/dmi.cc:673
 msgid   "Detachable"
 msgstr  ""
 
-#: ../core/dmi.cc:667
+#: ../core/dmi.cc:674
 msgid   "IoT Gateway"
 msgstr  ""
 
-#: ../core/dmi.cc:668
+#: ../core/dmi.cc:675
 msgid   "Embedded PC"
 msgstr  ""
 
-#: ../core/dmi.cc:669
+#: ../core/dmi.cc:676
 msgid   "Mini PC"
 msgstr  ""
 
-#: ../core/dmi.cc:670
+#: ../core/dmi.cc:677
 msgid   "Stick PC"
 msgstr  ""
 
-#: ../core/dmi.cc:1045
+#: ../core/dmi.cc:1052
 msgid   "BIOS"
 msgstr  ""
 
-#: ../core/dmi.cc:1147
+#: ../core/dmi.cc:1154
 msgid   "CPU"
 msgstr  ""
 
-#: ../core/dmi.cc:1198 ../core/dmi.cc:1312 ../core/dmi.cc:1613
+#: ../core/dmi.cc:1205 ../core/dmi.cc:1319 ../core/dmi.cc:1620
 msgid   "[empty]"
 msgstr  ""
 
-#: ../core/dmi.cc:1226
+#: ../core/dmi.cc:1233
 msgid   "64-bit capable"
 msgstr  ""
 
-#: ../core/dmi.cc:1259
+#: ../core/dmi.cc:1266
 msgid   " Memory Controller"
 msgstr  ""
 
-#: ../core/dmi.cc:1277 ../core/dmi.cc:1536
+#: ../core/dmi.cc:1284 ../core/dmi.cc:1543
 msgid   "empty memory bank"
 msgstr  ""
 
-#: ../core/dmi.cc:1447
+#: ../core/dmi.cc:1454
 msgid   "System Memory"
 msgstr  ""
 
-#: ../core/dmi.cc:1453
+#: ../core/dmi.cc:1460
 msgid   "Video Memory"
 msgstr  ""
 
-#: ../core/dmi.cc:1457
+#: ../core/dmi.cc:1464
 msgid   "Flash Memory"
 msgstr  ""
 
-#: ../core/dmi.cc:1461
+#: ../core/dmi.cc:1468
 msgid   "NVRAM"
 msgstr  ""
 
-#: ../core/dmi.cc:1465
+#: ../core/dmi.cc:1472
 msgid   "Cache Memory"
 msgstr  ""
 
-#: ../core/dmi.cc:1469
+#: ../core/dmi.cc:1476
 msgid   "Generic Memory"
 msgstr  ""
 
-#: ../core/dmi.cc:1490
+#: ../core/dmi.cc:1497
 msgid   "Parity error correction"
 msgstr  ""
 
-#: ../core/dmi.cc:1494
+#: ../core/dmi.cc:1501
 msgid   "Single-bit error-correcting code (ECC)"
 msgstr  ""
 
-#: ../core/dmi.cc:1498
+#: ../core/dmi.cc:1505
 msgid   "Multi-bit error-correcting code (ECC)"
 msgstr  ""
 
-#: ../core/dmi.cc:1502
+#: ../core/dmi.cc:1509
 msgid   "CRC error correction"
 msgstr  ""
 
-#: ../core/dmi.cc:1783
+#: ../core/dmi.cc:1790
 msgid   "make outbound connections"
 msgstr  ""
 
-#: ../core/dmi.cc:1784
+#: ../core/dmi.cc:1791
 msgid   "receive inbound connections"
 msgstr  ""
 
-#: ../core/hw.cc:1713
+#: ../core/hw.cc:1751
 msgid   "<!-- generated by lshw-"
 msgstr  ""
 
-#: ../core/hw.cc:1728
+#: ../core/hw.cc:1766
 msgid   "<!-- WARNING: not running as root -->"
 msgstr  ""
 
-#: ../core/hw.cc:2249
+#: ../core/hw.cc:2287
 msgid   "(none)"
 msgstr  ""
 
-#: ../core/hw.cc:2252
+#: ../core/hw.cc:2290
 msgid   "dma"
 msgstr  ""
 
-#: ../core/hw.cc:2256
+#: ../core/hw.cc:2294
 msgid   "irq"
 msgstr  ""
 
-#: ../core/hw.cc:2260
+#: ../core/hw.cc:2298
 msgid   "iomemory"
 msgstr  ""
 
-#: ../core/hw.cc:2264
+#: ../core/hw.cc:2302
 msgid   "memory"
 msgstr  ""
 
-#: ../core/hw.cc:2266
+#: ../core/hw.cc:2304
 msgid   "(prefetchable)"
 msgstr  ""
 
-#: ../core/hw.cc:2269
+#: ../core/hw.cc:2307
 msgid   "ioport"
 msgstr  ""
 
-#: ../core/hw.cc:2273
+#: ../core/hw.cc:2311
 #, c-format
 msgid   "%lx(size=%ld)"
 msgstr  ""
 
-#: ../core/hw.cc:2276
+#: ../core/hw.cc:2314
 msgid   "(unknown)"
 msgstr  ""
 
-#: ../core/hw.cc:2446
+#: ../core/hw.cc:2484
 msgid   "false"
 msgstr  ""
 
-#: ../core/hw.cc:2446
+#: ../core/hw.cc:2484
 msgid   "true"
 msgstr  ""
 
-#: ../core/hw.cc:2448
+#: ../core/hw.cc:2486
 msgid   "(nil)"
 msgstr  ""
 
@@ -837,139 +837,161 @@ msgstr  ""
 msgid   "System memory"
 msgstr  ""
 
-#: ../core/network.cc:274
+#: ../core/network.cc:340
 msgid   "Ethernet"
 msgstr  ""
 
-#: ../core/network.cc:276
+#: ../core/network.cc:342
 msgid   "SLIP"
 msgstr  ""
 
-#: ../core/network.cc:278
+#: ../core/network.cc:344
 msgid   "loopback"
 msgstr  ""
 
-#: ../core/network.cc:280
+#: ../core/network.cc:346
 msgid   "FDDI"
 msgstr  ""
 
-#: ../core/network.cc:282
+#: ../core/network.cc:348
 msgid   "IEEE1394"
 msgstr  ""
 
-#: ../core/network.cc:284
+#: ../core/network.cc:350
 msgid   "IRDA"
 msgstr  ""
 
-#: ../core/network.cc:286
+#: ../core/network.cc:352
 msgid   "PPP"
 msgstr  ""
 
-#: ../core/network.cc:288
+#: ../core/network.cc:354
 msgid   "X25"
 msgstr  ""
 
-#: ../core/network.cc:290
+#: ../core/network.cc:356
 msgid   "IPtunnel"
 msgstr  ""
 
-#: ../core/network.cc:292
+#: ../core/network.cc:358
 msgid   "Framerelay.DLCI"
 msgstr  ""
 
-#: ../core/network.cc:294
+#: ../core/network.cc:360
 msgid   "Framerelay.AD"
 msgstr  ""
 
-#: ../core/network.cc:296
+#: ../core/network.cc:362
 msgid   "IP6tunnel"
 msgstr  ""
 
-#: ../core/network.cc:298
+#: ../core/network.cc:364
 msgid   "IP6inIP4"
 msgstr  ""
 
-#: ../core/network.cc:364
+#: ../core/network.cc:520
 msgid   "twisted pair"
 msgstr  ""
 
-#: ../core/network.cc:366
+#: ../core/network.cc:522
 msgid   "AUI"
 msgstr  ""
 
-#: ../core/network.cc:368
+#: ../core/network.cc:524
 msgid   "BNC"
 msgstr  ""
 
-#: ../core/network.cc:370
+#: ../core/network.cc:526
 msgid   "Media Independent Interface"
 msgstr  ""
 
-#: ../core/network.cc:372
+#: ../core/network.cc:528
 msgid   "optical fibre"
 msgstr  ""
 
-#: ../core/network.cc:375
+#: ../core/network.cc:531
 msgid   "10Mbit/s"
 msgstr  ""
 
-#: ../core/network.cc:380
+#: ../core/network.cc:536
 msgid   "10Mbit/s (full duplex)"
 msgstr  ""
 
-#: ../core/network.cc:385
+#: ../core/network.cc:541
 msgid   "100Mbit/s"
 msgstr  ""
 
-#: ../core/network.cc:390
+#: ../core/network.cc:546
 msgid   "100Mbit/s (full duplex)"
 msgstr  ""
 
-#: ../core/network.cc:400 ../core/network.cc:405
+#: ../core/network.cc:556 ../core/network.cc:561
 msgid   "1Gbit/s (full duplex)"
 msgstr  ""
 
-#: ../core/network.cc:410 ../core/network.cc:415
+#: ../core/network.cc:566 ../core/network.cc:581
 msgid   "2.5Gbit/s (full duplex)"
 msgstr  ""
 
-#: ../core/network.cc:420
+#: ../core/network.cc:571
+msgid   "2500Mbit/s (full duplex)"
+msgstr  ""
+
+#: ../core/network.cc:576 ../core/network.cc:586
 msgid   "5Gbit/s (full duplex)"
 msgstr  ""
 
-#: ../core/network.cc:425 ../core/network.cc:432
+#: ../core/network.cc:591 ../core/network.cc:598 ../core/network.cc:603
+#: ../core/network.cc:608 ../core/network.cc:613 ../core/network.cc:618
+#: ../core/network.cc:623 ../core/network.cc:628
 msgid   "10Gbit/s (full duplex)"
 msgstr  ""
 
-#: ../core/network.cc:438
+#: ../core/network.cc:633 ../core/network.cc:638
+msgid   "20Gbit/s (full duplex)"
+msgstr  ""
+
+#: ../core/network.cc:644 ../core/network.cc:649 ../core/network.cc:654
 msgid   "25Gbit/s (full duplex)"
 msgstr  ""
 
-#: ../core/network.cc:444
+#: ../core/network.cc:660
 msgid   "40Gbit/s (full duplex)"
 msgstr  ""
 
-#: ../core/network.cc:448
+#: ../core/network.cc:666
+msgid   "50Gbit/s (full duplex)"
+msgstr  ""
+
+#: ../core/network.cc:672
+msgid   "56Gbit/s (full duplex)"
+msgstr  ""
+
+#: ../core/network.cc:678
+msgid   "100Gbit/s (full duplex)"
+msgstr  ""
+
+#: ../core/network.cc:682
 msgid   "Auto-negotiation"
 msgstr  ""
 
-#: ../core/network.cc:636 ../core/network.cc:644 ../core/network.cc:684
+#: ../core/network.cc:874 ../core/network.cc:882 ../core/network.cc:923
 msgid   "Logical interface"
 msgstr  ""
 
-#: ../core/network.cc:638
+#: ../core/network.cc:876
 msgid   "Physical interface"
 msgstr  ""
 
-#: ../core/network.cc:652
+#: ../core/network.cc:890
 msgid   "Wireless-LAN"
 msgstr  ""
 
-#: ../core/network.cc:654 ../core/usb.cc:263
+#: ../core/network.cc:892 ../core/usb.cc:263
 msgid   "Wireless interface"
 msgstr  ""
 
-#: ../core/pci.cc:736
+#: ../core/pci.cc:741
 msgid   "PCI Express"
 msgstr  ""
 
@@ -1345,15 +1367,15 @@ msgstr  ""
 msgid   "Encrypted volume"
 msgstr  ""
 
-#: ../core/volumes.cc:644
+#: ../core/volumes.cc:646
 msgid   "Contains a bootable Mac OS installation"
 msgstr  ""
 
-#: ../core/volumes.cc:646
+#: ../core/volumes.cc:648
 msgid   "Contains a bootable Mac OS X installation"
 msgstr  ""
 
-#: ../core/volumes.cc:1156
+#: ../core/volumes.cc:1171
 msgid   "initialized volume"
 msgstr  ""
 

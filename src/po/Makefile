@@ -1,6 +1,6 @@
 PACKAGENAME?=lshw
 
-LANGUAGES = ca es fr
+LANGUAGES = ca es fr ru
 SRCS = $(LANGUAGES:=.po)
 CATALOGS = $(LANGUAGES:=.mo)
 
