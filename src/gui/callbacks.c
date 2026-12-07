@@ -8,6 +8,7 @@
 #include "support.h"
 #include "version.h"
 #include "engine.h"
+#include "config.h"
 #include <string.h>
 
 extern GtkWidget *mainwindow;
@@ -57,7 +58,7 @@ on_about_activated                     (GSimpleAction   *action,
                                         gpointer         app)
 {
   gtk_show_about_dialog(GTK_WINDOW(mainwindow),
-                        "program-name", "GTK+ frontend for lshw",
+                        "program-name", _("GTK+ frontend for lshw"),
                         "website", "https://www.ezix.org/",
                         "copyright", "© 2004-2011 Lyonel Vincent\n© 2020 Emmanuel Gil Peyrot",
                         "version", getpackageversion(),
@@ -78,10 +79,10 @@ on_about_activated                     (GSimpleAction   *action,
                                   GTK_DIALOG_DESTROY_WITH_PARENT,
                                   GTK_MESSAGE_INFO,
                                   GTK_BUTTONS_CLOSE,
-                                  "The latest version is <tt>%s</tt>.\n\nYou can visit <span foreground=\"blue\"><u>http://www.ezix.org/</u></span> for more information.",
+                                  _("The latest version is <tt>%s</tt>.\n\nYou can visit <span foreground=\"blue\"><u>http://www.ezix.org/</u></span> for more information."),
                                   latest);
 
-        gtk_window_set_title(GTK_WINDOW(dialog), "Update available");
+        gtk_window_set_title(GTK_WINDOW(dialog), _("Update available"));
       }
 
       gtk_dialog_run(GTK_DIALOG(dialog));

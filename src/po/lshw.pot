@@ -7,7 +7,7 @@
 msgid   ""
 msgstr  "Project-Id-Version: PACKAGE VERSION\n"
         "Report-Msgid-Bugs-To: \n"
-        "POT-Creation-Date: 2026-12-07 06:27+0100\n"
+        "POT-Creation-Date: 2026-12-07 06:34+0100\n"
         "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
         "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
         "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -833,6 +833,10 @@ msgstr  ""
 msgid   "Linux LVM Physical Volume"
 msgstr  ""
 
+#: ../core/main.cc:179
+msgid   "Computer"
+msgstr  ""
+
 #: ../core/mem.cc:154
 msgid   "System memory"
 msgstr  ""
@@ -1377,6 +1381,117 @@ msgstr  ""
 
 #: ../core/volumes.cc:1171
 msgid   "initialized volume"
+msgstr  ""
+
+#: ../gui/callbacks.c:61
+msgid   "GTK+ frontend for lshw"
+msgstr  ""
+
+#: ../gui/callbacks.c:82
+#, c-format
+msgid   "The latest version is <tt>%s</tt>.\n"
+        "\n"
+        "You can visit <span foreground=\"blue\"><u>http://www.ezix.org/</u></span> for more information."
+msgstr  ""
+
+#: ../gui/callbacks.c:85
+msgid   "Update available"
+msgstr  ""
+
+#: ../gui/engine.cc:26
+msgid   "automatic file format"
+msgstr  ""
+
+#: ../gui/engine.cc:27
+msgid   "lshw XML format (.lshw, .xml)"
+msgstr  ""
+
+#: ../gui/engine.cc:28
+msgid   "plain text document (.text, .txt)"
+msgstr  ""
+
+#: ../gui/engine.cc:29
+msgid   "JavaScript Object Notation document (.json)"
+msgstr  ""
+
+#: ../gui/engine.cc:30
+msgid   "HTML document (.html, .htm)"
+msgstr  ""
+
+#: ../gui/engine.cc:225
+msgid   "Please select a node to display."
+msgstr  ""
+
+#: ../gui/engine.cc:267
+msgid   "scanning..."
+msgstr  ""
+
+#: ../gui/engine.cc:271
+msgid   "Scanning..."
+msgstr  ""
+
+#: ../gui/engine.cc:466
+msgid   "Save hardware configuration"
+msgstr  ""
+
+#: ../gui/engine.cc:469 ../gui/gtk-lshw.ui:230
+msgid   "_Save"
+msgstr  ""
+
+#: ../gui/engine.cc:470
+msgid   "_Cancel"
+msgstr  ""
+
+#: ../gui/engine.cc:472
+msgid   "Anonymize output"
+msgstr  ""
+
+#: ../gui/gtk-lshw.c:37
+msgid   "Executing this program as a normal user will give incomplete and maybe erroneous information."
+msgstr  ""
+
+#: ../gui/gtk-lshw.c:39 ../gui/gtk-lshw.ui:237
+msgid   "_Quit"
+msgstr  ""
+
+#: ../gui/gtk-lshw.c:40
+msgid   "_Execute"
+msgstr  ""
+
+#: ../gui/gtk-lshw.ui:6
+msgid   "lshw"
+msgstr  ""
+
+#: ../gui/gtk-lshw.ui:37
+msgid   "Rescan the hardware"
+msgstr  ""
+
+#: ../gui/gtk-lshw.ui:101 ../gui/gtk-lshw.ui:129 ../gui/gtk-lshw.ui:157
+msgid   "Click to select and double-click to navigate"
+msgstr  ""
+
+#: ../gui/gtk-lshw.ui:191
+msgid   "This pane displays detailed information about the selected hardware node"
+msgstr  ""
+
+#: ../gui/gtk-lshw.ui:227
+msgid   "_File"
+msgstr  ""
+
+#: ../gui/gtk-lshw.ui:244
+msgid   "_View"
+msgstr  ""
+
+#: ../gui/gtk-lshw.ui:247
+msgid   "_Refresh"
+msgstr  ""
+
+#: ../gui/gtk-lshw.ui:254
+msgid   "_Help"
+msgstr  ""
+
+#: ../gui/gtk-lshw.ui:257
+msgid   "_About"
 msgstr  ""
 
 #: ../gui/print-gui.cc:191

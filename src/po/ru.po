@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lshw\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 06:27+0100\n"
+"POT-Creation-Date: 2026-12-07 06:34+0100\n"
 "PO-Revision-Date: 2026-12-07 12:00+0300\n"
 "Last-Translator: Alexander Berg <256216494+wehrwolfmann@users.noreply.github.com>\n"
 "Language-Team: Russian\n"
@@ -834,6 +834,10 @@ msgstr "(nil)"
 msgid "Linux LVM Physical Volume"
 msgstr "Физический том Linux LVM"
 
+#: ../core/main.cc:179
+msgid "Computer"
+msgstr "Компьютер"
+
 #: ../core/mem.cc:154
 msgid "System memory"
 msgstr "Системная память"
@@ -1379,6 +1383,115 @@ msgstr "Содержит загрузочную установку Mac OS X"
 #: ../core/volumes.cc:1171
 msgid "initialized volume"
 msgstr "инициализированный том"
+
+#: ../gui/callbacks.c:61
+msgid "GTK+ frontend for lshw"
+msgstr "Графический интерфейс lshw"
+
+#: ../gui/callbacks.c:82
+#, c-format
+msgid "The latest version is <tt>%s</tt>.\n\nYou can visit <span foreground=\"blue\"><u>http://www.ezix.org/</u></span> for more information."
+msgstr "Последняя версия: <tt>%s</tt>.\n\nПодробности на сайте <span foreground=\"blue\"><u>http://www.ezix.org/</u></span>."
+
+#: ../gui/callbacks.c:85
+msgid "Update available"
+msgstr "Доступно обновление"
+
+#: ../gui/engine.cc:26
+msgid "automatic file format"
+msgstr "формат по расширению файла"
+
+#: ../gui/engine.cc:27
+msgid "lshw XML format (.lshw, .xml)"
+msgstr "формат XML lshw (.lshw, .xml)"
+
+#: ../gui/engine.cc:28
+msgid "plain text document (.text, .txt)"
+msgstr "простой текст (.text, .txt)"
+
+#: ../gui/engine.cc:29
+msgid "JavaScript Object Notation document (.json)"
+msgstr "документ JSON (.json)"
+
+#: ../gui/engine.cc:30
+msgid "HTML document (.html, .htm)"
+msgstr "документ HTML (.html, .htm)"
+
+#: ../gui/engine.cc:225
+msgid "Please select a node to display."
+msgstr "Выберите устройство для просмотра."
+
+#: ../gui/engine.cc:267
+msgid "scanning..."
+msgstr "опрос оборудования..."
+
+#: ../gui/engine.cc:271
+msgid "Scanning..."
+msgstr "Опрос оборудования..."
+
+#: ../gui/engine.cc:466
+msgid "Save hardware configuration"
+msgstr "Сохранить сведения об оборудовании"
+
+#: ../gui/engine.cc:469 ../gui/gtk-lshw.ui:230
+msgid "_Save"
+msgstr "_Сохранить"
+
+#: ../gui/engine.cc:470
+msgid "_Cancel"
+msgstr "_Отмена"
+
+#: ../gui/engine.cc:472
+msgid "Anonymize output"
+msgstr "Обезличить (убрать серийные номера)"
+
+#: ../gui/gtk-lshw.c:37
+msgid "Executing this program as a normal user will give incomplete and maybe erroneous information."
+msgstr "Если запустить эту программу от имени обычного пользователя, сведения будут неполными и, возможно, ошибочными."
+
+#: ../gui/gtk-lshw.c:39 ../gui/gtk-lshw.ui:237
+msgid "_Quit"
+msgstr "_Выйти"
+
+#: ../gui/gtk-lshw.c:40
+msgid "_Execute"
+msgstr "_Продолжить"
+
+#: ../gui/gtk-lshw.ui:6
+msgid "lshw"
+msgstr "Список оборудования"
+
+#: ../gui/gtk-lshw.ui:37
+msgid "Rescan the hardware"
+msgstr "Повторно опросить оборудование"
+
+#: ../gui/gtk-lshw.ui:101 ../gui/gtk-lshw.ui:129 ../gui/gtk-lshw.ui:157
+msgid "Click to select and double-click to navigate"
+msgstr "Щелчок выбирает, двойной щелчок открывает"
+
+#: ../gui/gtk-lshw.ui:191
+msgid "This pane displays detailed information about the selected hardware node"
+msgstr "Здесь показаны подробные сведения о выбранном устройстве"
+
+#: ../gui/gtk-lshw.ui:227
+msgid "_File"
+msgstr "_Файл"
+
+#: ../gui/gtk-lshw.ui:244
+msgid "_View"
+msgstr "_Вид"
+
+#: ../gui/gtk-lshw.ui:247
+msgid "_Refresh"
+msgstr "_Обновить"
+
+#: ../gui/gtk-lshw.ui:254
+msgid "_Help"
+msgstr "_Справка"
+
+#: ../gui/gtk-lshw.ui:257
+msgid "_About"
+msgstr "_О программе"
 
 #: ../gui/print-gui.cc:191
 msgid "configuration"

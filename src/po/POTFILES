@@ -43,3 +43,4 @@
 ../gui/callbacks.c
 ../gui/gtk-lshw.c
 ../gui/support.c
+../gui/gtk-lshw.ui

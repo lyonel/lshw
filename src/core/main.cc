@@ -19,6 +19,7 @@
 
 #include "version.h"
 #include "options.h"
+#include "config.h"
 #include "mem.h"
 #include "dmi.h"
 #include "cpuinfo.h"
@@ -175,7 +176,7 @@ bool scan_system(hwNode & system)
     status("");
 
     if (computer.getDescription() == "")
-      computer.setDescription("Computer");
+      computer.setDescription(_("Computer"));
     computer.assignPhysIds();
     computer.fixInconsistencies();
 
