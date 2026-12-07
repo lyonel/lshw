@@ -1,0 +1,1517 @@
+# Russian translation for lshw.
+# Copyright (C) 2026 Lyonel Vincent
+# This file is distributed under the same license as the lshw package.
+# Alexander Berg <256216494+wehrwolfmann@users.noreply.github.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: lshw\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 06:27+0100\n"
+"PO-Revision-Date: 2026-12-07 12:00+0300\n"
+"Last-Translator: Alexander Berg <256216494+wehrwolfmann@users.noreply.github.com>\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: ../core/abi.cc:50
+msgid "32-bit processes"
+msgstr "32-битные процессы"
+
+#: ../core/abi.cc:51
+msgid "64-bit processes"
+msgstr "64-битные процессы"
+
+#: ../core/cpuid.cc:285
+msgid "CPU virtualization (Vanderpool)"
+msgstr "Виртуализация CPU (Vanderpool)"
+
+#: ../core/cpuid.cc:298 ../core/cpuid.cc:299
+msgid "Logical CPU"
+msgstr "Логический CPU"
+
+#: ../core/cpuid.cc:302
+msgid "HyperThreading"
+msgstr "HyperThreading"
+
+#: ../core/cpuid.cc:366 ../core/cpuid.cc:373 ../core/cpuid.cc:467
+msgid "L1 cache"
+msgstr "Кэш L1"
+
+#: ../core/cpuid.cc:384 ../core/cpuid.cc:391 ../core/cpuid.cc:479
+msgid "L2 cache"
+msgstr "Кэш L2"
+
+#: ../core/dmi.cc:155
+msgid "Other Battery"
+msgstr "Прочая батарея"
+
+#: ../core/dmi.cc:156
+msgid "Unknown Battery"
+msgstr "Неизвестная батарея"
+
+#: ../core/dmi.cc:157
+msgid "Lead Acid Battery"
+msgstr "Свинцово-кислотная батарея"
+
+#: ../core/dmi.cc:158
+msgid "Nickel Cadmium Battery"
+msgstr "Никель-кадмиевая батарея"
+
+#: ../core/dmi.cc:159
+msgid "Nickel Metal Hydride Battery"
+msgstr "Никель-металлгидридная батарея"
+
+#: ../core/dmi.cc:160
+msgid "Lithium Ion Battery"
+msgstr "Литий-ионная батарея"
+
+#: ../core/dmi.cc:161
+msgid "Zinc Air Battery"
+msgstr "Воздушно-цинковая батарея"
+
+#: ../core/dmi.cc:162
+msgid "Lithium Polymer Battery"
+msgstr "Литий-полимерная батарея"
+
+#: ../core/dmi.cc:167
+msgid "Battery"
+msgstr "Батарея"
+
+#: ../core/dmi.cc:279
+msgid "Server Blade"
+msgstr "Серверный блейд"
+
+#: ../core/dmi.cc:280
+msgid "Connectivity Switch"
+msgstr "Коммутатор"
+
+#: ../core/dmi.cc:281
+msgid "System Management Module"
+msgstr "Модуль управления системой"
+
+#: ../core/dmi.cc:282
+msgid "Processor Module"
+msgstr "Процессорный модуль"
+
+#: ../core/dmi.cc:283
+msgid "I/O Module"
+msgstr "Модуль ввода-вывода"
+
+#: ../core/dmi.cc:284
+msgid "Memory Module"
+msgstr "Модуль памяти"
+
+#: ../core/dmi.cc:285
+msgid "Daughter Board"
+msgstr "Дочерняя плата"
+
+#: ../core/dmi.cc:286 ../core/dmi.cc:1101
+msgid "Motherboard"
+msgstr "Системная плата"
+
+#: ../core/dmi.cc:287
+msgid "Processor/Memory Module"
+msgstr "Модуль процессора и памяти"
+
+#: ../core/dmi.cc:288
+msgid "Processor/IO Module "
+msgstr "Модуль процессора и ввода-вывода "
+
+#: ../core/dmi.cc:289
+msgid "Interconnect Board"
+msgstr "Соединительная плата"
+
+#: ../core/dmi.cc:306
+msgid "ISA bus"
+msgstr "Шина ISA"
+
+#: ../core/dmi.cc:308
+msgid "MCA bus"
+msgstr "Шина MCA"
+
+#: ../core/dmi.cc:310
+msgid "EISA bus"
+msgstr "Шина EISA"
+
+#: ../core/dmi.cc:312
+msgid "PCI bus"
+msgstr "Шина PCI"
+
+#: ../core/dmi.cc:314
+msgid "PCMCIA/PCCard"
+msgstr "PCMCIA/PCCard"
+
+#: ../core/dmi.cc:316
+msgid "Plug-and-Play"
+msgstr "Plug-and-Play"
+
+#: ../core/dmi.cc:318
+msgid "Advanced Power Management"
+msgstr "Расширенное управление питанием (APM)"
+
+#: ../core/dmi.cc:320
+msgid "BIOS EEPROM can be upgraded"
+msgstr "Перепрошиваемая EEPROM BIOS"
+
+#: ../core/dmi.cc:322
+msgid "BIOS shadowing"
+msgstr "Теневое копирование BIOS"
+
+#: ../core/dmi.cc:324
+msgid "VESA video extensions"
+msgstr "Видеорасширения VESA"
+
+#: ../core/dmi.cc:326
+msgid "ESCD"
+msgstr "ESCD"
+
+#: ../core/dmi.cc:328
+msgid "Booting from CD-ROM/DVD"
+msgstr "Загрузка с CD-ROM/DVD"
+
+#: ../core/dmi.cc:330
+msgid "Selectable boot path"
+msgstr "Выбор загрузочного устройства"
+
+#: ../core/dmi.cc:332
+msgid "BIOS ROM is socketed"
+msgstr "ПЗУ BIOS в панельке"
+
+#: ../core/dmi.cc:334
+msgid "Booting from PCMCIA"
+msgstr "Загрузка с PCMCIA"
+
+#: ../core/dmi.cc:336
+msgid "Enhanced Disk Drive extensions"
+msgstr "Расширения Enhanced Disk Drive (EDD)"
+
+#: ../core/dmi.cc:338
+msgid "NEC 9800 floppy"
+msgstr "Дисковод NEC 9800"
+
+#: ../core/dmi.cc:340
+msgid "Toshiba floppy"
+msgstr "Дисковод Toshiba"
+
+#: ../core/dmi.cc:342
+msgid "5.25\" 360KB floppy"
+msgstr "Дисковод 5,25\" 360 КБ"
+
+#: ../core/dmi.cc:344
+msgid "5.25\" 1.2MB floppy"
+msgstr "Дисковод 5,25\" 1,2 МБ"
+
+#: ../core/dmi.cc:346
+msgid "3.5\" 720KB floppy"
+msgstr "Дисковод 3,5\" 720 КБ"
+
+#: ../core/dmi.cc:348
+msgid "3.5\" 2.88MB floppy"
+msgstr "Дисковод 3,5\" 2,88 МБ"
+
+#: ../core/dmi.cc:350
+msgid "Print Screen key"
+msgstr "Клавиша Print Screen"
+
+#: ../core/dmi.cc:352
+msgid "i8042 keyboard controller"
+msgstr "Контроллер клавиатуры i8042"
+
+#: ../core/dmi.cc:354
+msgid "INT14 serial line control"
+msgstr "Управление последовательным портом через INT14"
+
+#: ../core/dmi.cc:356
+msgid "INT17 printer control"
+msgstr "Управление принтером через INT17"
+
+#: ../core/dmi.cc:358
+msgid "INT10 CGA/Mono video"
+msgstr "Видео CGA/Mono через INT10"
+
+#: ../core/dmi.cc:360
+msgid "NEC PC-98"
+msgstr "NEC PC-98"
+
+#: ../core/dmi.cc:372
+msgid "ACPI"
+msgstr "ACPI"
+
+#: ../core/dmi.cc:374
+msgid "USB legacy emulation"
+msgstr "Эмуляция устаревших USB-устройств"
+
+#: ../core/dmi.cc:376
+msgid "AGP"
+msgstr "AGP"
+
+#: ../core/dmi.cc:378
+msgid "I2O booting"
+msgstr "Загрузка через I2O"
+
+#: ../core/dmi.cc:380
+msgid "Booting from LS-120"
+msgstr "Загрузка с LS-120"
+
+#: ../core/dmi.cc:382
+msgid "Booting from ATAPI ZIP"
+msgstr "Загрузка с ATAPI ZIP"
+
+#: ../core/dmi.cc:384
+msgid "Booting from IEEE1394 (Firewire)"
+msgstr "Загрузка с IEEE1394 (FireWire)"
+
+#: ../core/dmi.cc:386
+msgid "Smart battery"
+msgstr "Интеллектуальная батарея"
+
+#: ../core/dmi.cc:392
+msgid "BIOS boot specification"
+msgstr "Спецификация загрузки BIOS"
+
+#: ../core/dmi.cc:395
+msgid "Function-key initiated network service boot"
+msgstr "Сетевая загрузка по функциональной клавише"
+
+#: ../core/dmi.cc:397
+msgid "UEFI specification is supported"
+msgstr "Поддерживается спецификация UEFI"
+
+#: ../core/dmi.cc:399
+msgid "This machine is a virtual machine"
+msgstr "Это виртуальная машина"
+
+#: ../core/dmi.cc:429
+msgid "Non-burst"
+msgstr "Без пакетного режима"
+
+#: ../core/dmi.cc:431
+msgid "Burst"
+msgstr "Пакетный режим"
+
+#: ../core/dmi.cc:433
+msgid "Pipeline burst"
+msgstr "Конвейерный пакетный режим"
+
+#: ../core/dmi.cc:435 ../core/dmi.cc:615
+msgid "Synchronous"
+msgstr "Синхронная"
+
+#: ../core/dmi.cc:437
+msgid "Asynchronous"
+msgstr "Асинхронная"
+
+#: ../core/dmi.cc:453
+msgid "Internal"
+msgstr "Внутренний"
+
+#: ../core/dmi.cc:456
+msgid "External"
+msgstr "Внешний"
+
+#: ../core/dmi.cc:465
+msgid "Write-through"
+msgstr "Сквозная запись"
+
+#: ../core/dmi.cc:468
+msgid "Write-back"
+msgstr "Отложенная запись"
+
+#: ../core/dmi.cc:471
+msgid "Varies With Memory Address"
+msgstr "Зависит от адреса памяти"
+
+#: ../core/dmi.cc:475
+msgid "cache"
+msgstr "кэш"
+
+#: ../core/dmi.cc:480
+msgid "Instruction cache"
+msgstr "Кэш команд"
+
+#: ../core/dmi.cc:483
+msgid "Data cache"
+msgstr "Кэш данных"
+
+#: ../core/dmi.cc:486
+msgid "Unified cache"
+msgstr "Общий кэш"
+
+#: ../core/dmi.cc:501
+msgid "System board or motherboard"
+msgstr "Системная (материнская) плата"
+
+#: ../core/dmi.cc:502
+msgid "ISA add-on card"
+msgstr "Плата расширения ISA"
+
+#: ../core/dmi.cc:503
+msgid "EISA add-on card"
+msgstr "Плата расширения EISA"
+
+#: ../core/dmi.cc:504
+msgid "PCI add-on card"
+msgstr "Плата расширения PCI"
+
+#: ../core/dmi.cc:505
+msgid "MCA add-on card"
+msgstr "Плата расширения MCA"
+
+#: ../core/dmi.cc:506
+msgid "PCMCIA add-on card"
+msgstr "Плата расширения PCMCIA"
+
+#: ../core/dmi.cc:507
+msgid "Proprietary add-on card"
+msgstr "Фирменная плата расширения"
+
+#: ../core/dmi.cc:508
+msgid "NuBus"
+msgstr "NuBus"
+
+#: ../core/dmi.cc:512
+msgid "PC-98/C20 add-on card"
+msgstr "Плата расширения PC-98/C20"
+
+#: ../core/dmi.cc:513
+msgid "PC-98/C24 add-on card"
+msgstr "Плата расширения PC-98/C24"
+
+#: ../core/dmi.cc:514
+msgid "PC-98/E add-on card"
+msgstr "Плата расширения PC-98/E"
+
+#: ../core/dmi.cc:515
+msgid "PC-98/Local bus add-on card"
+msgstr "Плата расширения PC-98/Local bus"
+
+#: ../core/dmi.cc:516
+msgid "PC-98/Card slot add-on card"
+msgstr "Плата расширения PC-98/Card slot"
+
+#: ../core/dmi.cc:533
+msgid " SIMM"
+msgstr " SIMM"
+
+#: ../core/dmi.cc:534
+msgid " SIP"
+msgstr " SIP"
+
+#: ../core/dmi.cc:535
+msgid " Chip"
+msgstr " Микросхема"
+
+#: ../core/dmi.cc:536
+msgid " DIP"
+msgstr " DIP"
+
+#: ../core/dmi.cc:537
+msgid " ZIP"
+msgstr " ZIP"
+
+#: ../core/dmi.cc:538
+msgid " Proprietary Card"
+msgstr " Фирменная плата"
+
+#: ../core/dmi.cc:539
+msgid " DIMM"
+msgstr " DIMM"
+
+#: ../core/dmi.cc:540
+msgid " TSOP"
+msgstr " TSOP"
+
+#: ../core/dmi.cc:541
+msgid " Row of chips"
+msgstr " Ряд микросхем"
+
+#: ../core/dmi.cc:542
+msgid " RIMM"
+msgstr " RIMM"
+
+#: ../core/dmi.cc:543
+msgid " SODIMM"
+msgstr " SODIMM"
+
+#: ../core/dmi.cc:544
+msgid " SRIMM"
+msgstr " SRIMM"
+
+#: ../core/dmi.cc:545
+msgid " FB-DIMM"
+msgstr " FB-DIMM"
+
+#: ../core/dmi.cc:560
+msgid " DRAM"
+msgstr " DRAM"
+
+#: ../core/dmi.cc:561
+msgid " EDRAM"
+msgstr " EDRAM"
+
+#: ../core/dmi.cc:562
+msgid " VRAM"
+msgstr " VRAM"
+
+#: ../core/dmi.cc:563
+msgid " SRAM"
+msgstr " SRAM"
+
+#: ../core/dmi.cc:564
+msgid " RAM"
+msgstr " RAM"
+
+#: ../core/dmi.cc:565
+msgid " ROM"
+msgstr " ROM"
+
+#: ../core/dmi.cc:566
+msgid " FLASH"
+msgstr " FLASH"
+
+#: ../core/dmi.cc:567
+msgid " EEPROM"
+msgstr " EEPROM"
+
+#: ../core/dmi.cc:568
+msgid " FEPROM"
+msgstr " FEPROM"
+
+#: ../core/dmi.cc:569
+msgid " EPROM"
+msgstr " EPROM"
+
+#: ../core/dmi.cc:570
+msgid " CDRAM"
+msgstr " CDRAM"
+
+#: ../core/dmi.cc:571
+msgid " 3DRAM"
+msgstr " 3DRAM"
+
+#: ../core/dmi.cc:572
+msgid " SDRAM"
+msgstr " SDRAM"
+
+#: ../core/dmi.cc:573
+msgid " SGRAM"
+msgstr " SGRAM"
+
+#: ../core/dmi.cc:574
+msgid " RDRAM"
+msgstr " RDRAM"
+
+#: ../core/dmi.cc:575
+msgid " DDR"
+msgstr " DDR"
+
+#: ../core/dmi.cc:576
+msgid " DDR2"
+msgstr " DDR2"
+
+#: ../core/dmi.cc:577
+msgid " DDR2 FB-DIMM"
+msgstr " DDR2 FB-DIMM"
+
+#: ../core/dmi.cc:607
+msgid "Fast-paged"
+msgstr "Быстрая страничная"
+
+#: ../core/dmi.cc:609
+msgid "Static column"
+msgstr "Статическая выборка столбцов"
+
+#: ../core/dmi.cc:611
+msgid "Pseudo-static"
+msgstr "Псевдостатическая"
+
+#: ../core/dmi.cc:613
+msgid "RAMBUS"
+msgstr "RAMBUS"
+
+#: ../core/dmi.cc:617
+msgid "CMOS"
+msgstr "CMOS"
+
+#: ../core/dmi.cc:619
+msgid "EDO"
+msgstr "EDO"
+
+#: ../core/dmi.cc:621
+msgid "Window DRAM"
+msgstr "Window DRAM"
+
+#: ../core/dmi.cc:623
+msgid "Cache DRAM"
+msgstr "Cache DRAM"
+
+#: ../core/dmi.cc:625
+msgid "Non-volatile"
+msgstr "Энергонезависимая"
+
+#: ../core/dmi.cc:627
+msgid "Registered (Buffered)"
+msgstr "Регистровая (буферизованная)"
+
+#: ../core/dmi.cc:629
+msgid "Unbuffered (Unregistered)"
+msgstr "Небуферизованная (без регистра)"
+
+#: ../core/dmi.cc:631
+msgid "LRDIMM"
+msgstr "LRDIMM"
+
+#: ../core/dmi.cc:644
+msgid "Desktop Computer"
+msgstr "Настольный компьютер"
+
+#: ../core/dmi.cc:645
+msgid "Low Profile Desktop Computer"
+msgstr "Низкопрофильный настольный компьютер"
+
+#: ../core/dmi.cc:646
+msgid "Pizza Box Computer"
+msgstr "Компьютер в корпусе «pizza box»"
+
+#: ../core/dmi.cc:647
+msgid "Mini Tower Computer"
+msgstr "Компьютер в корпусе Mini Tower"
+
+#: ../core/dmi.cc:648
+msgid "Tower Computer"
+msgstr "Компьютер в корпусе Tower"
+
+#: ../core/dmi.cc:649
+msgid "Portable Computer"
+msgstr "Переносной компьютер"
+
+#: ../core/dmi.cc:650
+msgid "Laptop"
+msgstr "Ноутбук"
+
+#: ../core/dmi.cc:651
+msgid "Notebook"
+msgstr "Ноутбук"
+
+#: ../core/dmi.cc:652
+msgid "Hand Held Computer"
+msgstr "Карманный компьютер"
+
+#: ../core/dmi.cc:653
+msgid "Docking Station"
+msgstr "Стыковочная станция"
+
+#: ../core/dmi.cc:654
+msgid "All In One"
+msgstr "Моноблок"
+
+#: ../core/dmi.cc:655
+msgid "Sub Notebook"
+msgstr "Субноутбук"
+
+#: ../core/dmi.cc:656
+msgid "Space-saving Computer"
+msgstr "Компактный компьютер"
+
+#: ../core/dmi.cc:657
+msgid "Lunch Box Computer"
+msgstr "Компьютер в корпусе «lunch box»"
+
+#: ../core/dmi.cc:658
+msgid "System"
+msgstr "Система"
+
+#: ../core/dmi.cc:659
+msgid "Expansion Chassis"
+msgstr "Корпус расширения"
+
+#: ../core/dmi.cc:660
+msgid "Sub Chassis"
+msgstr "Дополнительный корпус"
+
+#: ../core/dmi.cc:661
+msgid "Bus Expansion Chassis"
+msgstr "Корпус расширения шины"
+
+#: ../core/dmi.cc:662
+msgid "Peripheral Chassis"
+msgstr "Корпус периферийных устройств"
+
+#: ../core/dmi.cc:663
+msgid "RAID Chassis"
+msgstr "Корпус RAID"
+
+#: ../core/dmi.cc:664
+msgid "Rack Mount Chassis"
+msgstr "Стоечный корпус"
+
+#: ../core/dmi.cc:665
+msgid "Sealed-case PC"
+msgstr "Компьютер в герметичном корпусе"
+
+#: ../core/dmi.cc:666
+msgid "Multi-system"
+msgstr "Многосистемный корпус"
+
+#: ../core/dmi.cc:667
+msgid "Compact PCI"
+msgstr "CompactPCI"
+
+#: ../core/dmi.cc:668
+msgid "Advanced TCA"
+msgstr "AdvancedTCA"
+
+#: ../core/dmi.cc:669
+msgid "Blade"
+msgstr "Блейд"
+
+#: ../core/dmi.cc:670
+msgid "Blade enclosure"
+msgstr "Блейд-шасси"
+
+#: ../core/dmi.cc:671
+msgid "Tablet"
+msgstr "Планшет"
+
+#: ../core/dmi.cc:672
+msgid "Convertible"
+msgstr "Трансформер"
+
+#: ../core/dmi.cc:673
+msgid "Detachable"
+msgstr "Планшет со съёмной клавиатурой"
+
+#: ../core/dmi.cc:674
+msgid "IoT Gateway"
+msgstr "Шлюз IoT"
+
+#: ../core/dmi.cc:675
+msgid "Embedded PC"
+msgstr "Встраиваемый компьютер"
+
+#: ../core/dmi.cc:676
+msgid "Mini PC"
+msgstr "Мини-ПК"
+
+#: ../core/dmi.cc:677
+msgid "Stick PC"
+msgstr "Компьютер-брелок (Stick PC)"
+
+#: ../core/dmi.cc:1052
+msgid "BIOS"
+msgstr "BIOS"
+
+#: ../core/dmi.cc:1154
+msgid "CPU"
+msgstr "CPU"
+
+#: ../core/dmi.cc:1205 ../core/dmi.cc:1319 ../core/dmi.cc:1620
+msgid "[empty]"
+msgstr "[пусто]"
+
+#: ../core/dmi.cc:1233
+msgid "64-bit capable"
+msgstr "Поддержка 64 бит"
+
+#: ../core/dmi.cc:1266
+msgid " Memory Controller"
+msgstr " контроллер памяти"
+
+#: ../core/dmi.cc:1284 ../core/dmi.cc:1543
+msgid "empty memory bank"
+msgstr "пустой банк памяти"
+
+#: ../core/dmi.cc:1454
+msgid "System Memory"
+msgstr "Системная память"
+
+#: ../core/dmi.cc:1460
+msgid "Video Memory"
+msgstr "Видеопамять"
+
+#: ../core/dmi.cc:1464
+msgid "Flash Memory"
+msgstr "Флеш-память"
+
+#: ../core/dmi.cc:1468
+msgid "NVRAM"
+msgstr "NVRAM"
+
+#: ../core/dmi.cc:1472
+msgid "Cache Memory"
+msgstr "Кэш-память"
+
+#: ../core/dmi.cc:1476
+msgid "Generic Memory"
+msgstr "Память общего назначения"
+
+#: ../core/dmi.cc:1497
+msgid "Parity error correction"
+msgstr "Контроль чётности"
+
+#: ../core/dmi.cc:1501
+msgid "Single-bit error-correcting code (ECC)"
+msgstr "Исправление однобитовых ошибок (ECC)"
+
+#: ../core/dmi.cc:1505
+msgid "Multi-bit error-correcting code (ECC)"
+msgstr "Исправление многобитовых ошибок (ECC)"
+
+#: ../core/dmi.cc:1509
+msgid "CRC error correction"
+msgstr "Исправление ошибок по CRC"
+
+#: ../core/dmi.cc:1790
+msgid "make outbound connections"
+msgstr "исходящие соединения"
+
+#: ../core/dmi.cc:1791
+msgid "receive inbound connections"
+msgstr "входящие соединения"
+
+#: ../core/hw.cc:1751
+msgid "<!-- generated by lshw-"
+msgstr "<!-- создано lshw-"
+
+#: ../core/hw.cc:1766
+msgid "<!-- WARNING: not running as root -->"
+msgstr "<!-- ВНИМАНИЕ: запущено не от имени root -->"
+
+#: ../core/hw.cc:2287
+msgid "(none)"
+msgstr "(нет)"
+
+#: ../core/hw.cc:2290
+msgid "dma"
+msgstr "dma"
+
+#: ../core/hw.cc:2294
+msgid "irq"
+msgstr "irq"
+
+#: ../core/hw.cc:2298
+msgid "iomemory"
+msgstr "iomemory"
+
+#: ../core/hw.cc:2302
+msgid "memory"
+msgstr "memory"
+
+#: ../core/hw.cc:2304
+msgid "(prefetchable)"
+msgstr "(с упреждающей выборкой)"
+
+#: ../core/hw.cc:2307
+msgid "ioport"
+msgstr "ioport"
+
+#: ../core/hw.cc:2311
+#, c-format
+msgid "%lx(size=%ld)"
+msgstr "%lx(размер=%ld)"
+
+#: ../core/hw.cc:2314
+msgid "(unknown)"
+msgstr "(неизвестно)"
+
+#: ../core/hw.cc:2484
+msgid "false"
+msgstr "false"
+
+#: ../core/hw.cc:2484
+msgid "true"
+msgstr "true"
+
+#: ../core/hw.cc:2486
+msgid "(nil)"
+msgstr "(nil)"
+
+#: ../core/lvm.cc:132
+msgid "Linux LVM Physical Volume"
+msgstr "Физический том Linux LVM"
+
+#: ../core/mem.cc:154
+msgid "System memory"
+msgstr "Системная память"
+
+#: ../core/network.cc:340
+msgid "Ethernet"
+msgstr "Ethernet"
+
+#: ../core/network.cc:342
+msgid "SLIP"
+msgstr "SLIP"
+
+#: ../core/network.cc:344
+msgid "loopback"
+msgstr "loopback"
+
+#: ../core/network.cc:346
+msgid "FDDI"
+msgstr "FDDI"
+
+#: ../core/network.cc:348
+msgid "IEEE1394"
+msgstr "IEEE1394"
+
+#: ../core/network.cc:350
+msgid "IRDA"
+msgstr "IRDA"
+
+#: ../core/network.cc:352
+msgid "PPP"
+msgstr "PPP"
+
+#: ../core/network.cc:354
+msgid "X25"
+msgstr "X25"
+
+#: ../core/network.cc:356
+msgid "IPtunnel"
+msgstr "IPtunnel"
+
+#: ../core/network.cc:358
+msgid "Framerelay.DLCI"
+msgstr "Framerelay.DLCI"
+
+#: ../core/network.cc:360
+msgid "Framerelay.AD"
+msgstr "Framerelay.AD"
+
+#: ../core/network.cc:362
+msgid "IP6tunnel"
+msgstr "IP6tunnel"
+
+#: ../core/network.cc:364
+msgid "IP6inIP4"
+msgstr "IP6inIP4"
+
+#: ../core/network.cc:520
+msgid "twisted pair"
+msgstr "витая пара"
+
+#: ../core/network.cc:522
+msgid "AUI"
+msgstr "AUI"
+
+#: ../core/network.cc:524
+msgid "BNC"
+msgstr "BNC"
+
+#: ../core/network.cc:526
+msgid "Media Independent Interface"
+msgstr "Media Independent Interface (MII)"
+
+#: ../core/network.cc:528
+msgid "optical fibre"
+msgstr "оптоволокно"
+
+#: ../core/network.cc:531
+msgid "10Mbit/s"
+msgstr "10 Мбит/с"
+
+#: ../core/network.cc:536
+msgid "10Mbit/s (full duplex)"
+msgstr "10 Мбит/с (полный дуплекс)"
+
+#: ../core/network.cc:541
+msgid "100Mbit/s"
+msgstr "100 Мбит/с"
+
+#: ../core/network.cc:546
+msgid "100Mbit/s (full duplex)"
+msgstr "100 Мбит/с (полный дуплекс)"
+
+#: ../core/network.cc:556 ../core/network.cc:561
+msgid "1Gbit/s (full duplex)"
+msgstr "1 Гбит/с (полный дуплекс)"
+
+#: ../core/network.cc:566 ../core/network.cc:581
+msgid "2.5Gbit/s (full duplex)"
+msgstr "2,5 Гбит/с (полный дуплекс)"
+
+#: ../core/network.cc:571
+msgid "2500Mbit/s (full duplex)"
+msgstr "2500 Мбит/с (полный дуплекс)"
+
+#: ../core/network.cc:576 ../core/network.cc:586
+msgid "5Gbit/s (full duplex)"
+msgstr "5 Гбит/с (полный дуплекс)"
+
+#: ../core/network.cc:591 ../core/network.cc:598 ../core/network.cc:603
+#: ../core/network.cc:608 ../core/network.cc:613 ../core/network.cc:618
+#: ../core/network.cc:623 ../core/network.cc:628
+msgid "10Gbit/s (full duplex)"
+msgstr "10 Гбит/с (полный дуплекс)"
+
+#: ../core/network.cc:633 ../core/network.cc:638
+msgid "20Gbit/s (full duplex)"
+msgstr "20 Гбит/с (полный дуплекс)"
+
+#: ../core/network.cc:644 ../core/network.cc:649 ../core/network.cc:654
+msgid "25Gbit/s (full duplex)"
+msgstr "25 Гбит/с (полный дуплекс)"
+
+#: ../core/network.cc:660
+msgid "40Gbit/s (full duplex)"
+msgstr "40 Гбит/с (полный дуплекс)"
+
+#: ../core/network.cc:666
+msgid "50Gbit/s (full duplex)"
+msgstr "50 Гбит/с (полный дуплекс)"
+
+#: ../core/network.cc:672
+msgid "56Gbit/s (full duplex)"
+msgstr "56 Гбит/с (полный дуплекс)"
+
+#: ../core/network.cc:678
+msgid "100Gbit/s (full duplex)"
+msgstr "100 Гбит/с (полный дуплекс)"
+
+#: ../core/network.cc:682
+msgid "Auto-negotiation"
+msgstr "Автосогласование"
+
+#: ../core/network.cc:874 ../core/network.cc:882 ../core/network.cc:923
+msgid "Logical interface"
+msgstr "Логический интерфейс"
+
+#: ../core/network.cc:876
+msgid "Physical interface"
+msgstr "Физический интерфейс"
+
+#: ../core/network.cc:890
+msgid "Wireless-LAN"
+msgstr "Беспроводная ЛВС"
+
+#: ../core/network.cc:892 ../core/usb.cc:263
+msgid "Wireless interface"
+msgstr "Беспроводной интерфейс"
+
+#: ../core/pci.cc:741
+msgid "PCI Express"
+msgstr "PCI Express"
+
+#: ../core/print.cc:143 ../gui/print-gui.cc:114
+msgid " DISABLED"
+msgstr " ОТКЛЮЧЕНО"
+
+#: ../core/print.cc:145 ../gui/print-gui.cc:116
+msgid " UNCLAIMED"
+msgstr " НЕ ЗАНЯТО ДРАЙВЕРОМ"
+
+#: ../core/print.cc:178
+msgid "description"
+msgstr "описание"
+
+#: ../core/print.cc:195 ../gui/print-gui.cc:137
+msgid "product"
+msgstr "модель"
+
+#: ../core/print.cc:212 ../gui/print-gui.cc:138
+msgid "vendor"
+msgstr "производитель"
+
+#: ../core/print.cc:229
+msgid "physical id"
+msgstr "физический id"
+
+#: ../core/print.cc:246 ../gui/print-gui.cc:139
+msgid "bus info"
+msgstr "адрес на шине"
+
+#: ../core/print.cc:267 ../gui/print-gui.cc:145
+msgid "logical name"
+msgstr "логическое имя"
+
+#: ../core/print.cc:285 ../gui/print-gui.cc:148
+msgid "version"
+msgstr "версия"
+
+#: ../core/print.cc:302
+msgid "date"
+msgstr "дата"
+
+#: ../core/print.cc:319 ../gui/print-gui.cc:149
+msgid "serial"
+msgstr "серийный номер"
+
+#: ../core/print.cc:336 ../gui/print-gui.cc:150
+msgid "slot"
+msgstr "разъём"
+
+#: ../core/print.cc:353 ../gui/print-gui.cc:153
+msgid "size"
+msgstr "размер"
+
+#: ../core/print.cc:407 ../gui/print-gui.cc:155
+msgid "capacity"
+msgstr "ёмкость"
+
+#: ../core/print.cc:463
+msgid "address"
+msgstr "адрес"
+
+#: ../core/print.cc:466
+msgid "range"
+msgstr "диапазон"
+
+#: ../core/print.cc:477 ../gui/print-gui.cc:158
+msgid "width"
+msgstr "разрядность"
+
+#: ../core/print.cc:491 ../gui/print-gui.cc:161
+msgid "clock"
+msgstr "частота"
+
+#: ../core/print.cc:508 ../gui/print-gui.cc:168
+msgid "capabilities"
+msgstr "возможности"
+
+#: ../core/print.cc:529
+msgid "configuration:"
+msgstr "конфигурация:"
+
+#: ../core/print.cc:531
+msgid "configuration of "
+msgstr "конфигурация "
+
+#: ../core/print.cc:551
+msgid "resources:"
+msgstr "ресурсы:"
+
+#: ../core/print.cc:553
+msgid "resources of "
+msgstr "ресурсы "
+
+#: ../core/print.cc:706
+msgid "H/W path"
+msgstr "Путь"
+
+#: ../core/print.cc:707 ../core/print.cc:724
+msgid "Device"
+msgstr "Устройство"
+
+#: ../core/print.cc:708 ../core/print.cc:725
+msgid "Class"
+msgstr "Класс"
+
+#: ../core/print.cc:709 ../core/print.cc:726
+msgid "Description"
+msgstr "Описание"
+
+#: ../core/print.cc:723
+msgid "Bus info"
+msgstr "Адрес на шине"
+
+#: ../core/usb.cc:167
+msgid "Audio device"
+msgstr "Звуковое устройство"
+
+#: ../core/usb.cc:171
+msgid "Control device"
+msgstr "Управляющее устройство"
+
+#: ../core/usb.cc:174
+msgid "MIDI"
+msgstr "MIDI"
+
+#: ../core/usb.cc:176
+msgid "Audio streaming"
+msgstr "Потоковое аудио"
+
+#: ../core/usb.cc:182
+msgid "Communication device"
+msgstr "Устройство связи"
+
+#: ../core/usb.cc:185
+msgid "Modem"
+msgstr "Модем"
+
+#: ../core/usb.cc:186
+msgid "AT (Hayes) compatible"
+msgstr "Совместимый с AT (Hayes)"
+
+#: ../core/usb.cc:188
+msgid "Ethernet networking"
+msgstr "Сеть Ethernet"
+
+#: ../core/usb.cc:189
+msgid "OBEX networking"
+msgstr "Сеть OBEX"
+
+#: ../core/usb.cc:193
+msgid "Human interface device"
+msgstr "Устройство ввода (HID)"
+
+#: ../core/usb.cc:199
+msgid "Keyboard"
+msgstr "Клавиатура"
+
+#: ../core/usb.cc:202
+msgid "Mouse"
+msgstr "Мышь"
+
+#: ../core/usb.cc:209
+msgid "Printer"
+msgstr "Принтер"
+
+#: ../core/usb.cc:216
+msgid "Unidirectional"
+msgstr "Однонаправленный"
+
+#: ../core/usb.cc:219
+msgid "Bidirectional"
+msgstr "Двунаправленный"
+
+#: ../core/usb.cc:222
+msgid "IEEE 1284.4 compatible bidirectional"
+msgstr "Двунаправленный, совместимый с IEEE 1284.4"
+
+#: ../core/usb.cc:229
+msgid "Mass storage device"
+msgstr "Запоминающее устройство"
+
+#: ../core/usb.cc:233
+msgid "RBC (typically Flash) mass storage"
+msgstr "Запоминающее устройство RBC (обычно флеш-память)"
+
+#: ../core/usb.cc:236
+msgid "SFF-8020i, MMC-2 (ATAPI)"
+msgstr "SFF-8020i, MMC-2 (ATAPI)"
+
+#: ../core/usb.cc:239
+msgid "Floppy (UFI)"
+msgstr "Дисковод (UFI)"
+
+#: ../core/usb.cc:242
+msgid "SCSI"
+msgstr "SCSI"
+
+#: ../core/usb.cc:248
+msgid "USB hub"
+msgstr "USB-концентратор"
+
+#: ../core/usb.cc:255
+msgid "Smart card reader"
+msgstr "Устройство чтения смарт-карт"
+
+#: ../core/usb.cc:259
+msgid "Video"
+msgstr "Видео"
+
+#: ../core/usb.cc:266
+msgid "Bluetooth wireless interface"
+msgstr "Беспроводной интерфейс Bluetooth"
+
+#: ../core/usb.cc:267
+msgid "Bluetooth wireless radio"
+msgstr "Радиомодуль Bluetooth"
+
+#: ../core/usb.cc:272
+msgid "Generic USB device"
+msgstr "USB-устройство общего назначения"
+
+#: ../core/volumes.cc:49
+msgid "Blank volume"
+msgstr "Пустой том"
+
+#: ../core/volumes.cc:50
+msgid "Windows FAT volume"
+msgstr "Том Windows FAT"
+
+#: ../core/volumes.cc:51
+msgid "Windows NTFS volume"
+msgstr "Том Windows NTFS"
+
+#: ../core/volumes.cc:52
+msgid "OS/2 HPFS volume"
+msgstr "Том OS/2 HPFS"
+
+#: ../core/volumes.cc:53
+msgid "EXT2/EXT3 volume"
+msgstr "Том EXT2/EXT3"
+
+#: ../core/volumes.cc:54
+msgid "Linux ReiserFS volume"
+msgstr "Том Linux ReiserFS"
+
+#: ../core/volumes.cc:55
+msgid "Linux ROMFS volume"
+msgstr "Том Linux ROMFS"
+
+#: ../core/volumes.cc:56
+msgid "Linux SquashFS volume"
+msgstr "Том Linux SquashFS"
+
+#: ../core/volumes.cc:57
+msgid "Linux CramFS volume"
+msgstr "Том Linux CramFS"
+
+#: ../core/volumes.cc:58
+msgid "MinixFS volume"
+msgstr "Том MinixFS"
+
+#: ../core/volumes.cc:59
+msgid "System V FS volume"
+msgstr "Том System V FS"
+
+#: ../core/volumes.cc:60
+msgid "Linux JFS volume"
+msgstr "Том Linux JFS"
+
+#: ../core/volumes.cc:61
+msgid "Linux XFS volume"
+msgstr "Том Linux XFS"
+
+#: ../core/volumes.cc:62
+msgid "ISO-9660 volume"
+msgstr "Том ISO-9660"
+
+#: ../core/volumes.cc:63
+msgid "X-Box DVD volume"
+msgstr "Том X-Box DVD"
+
+#: ../core/volumes.cc:64
+msgid "UDF volume"
+msgstr "Том UDF"
+
+#: ../core/volumes.cc:65
+msgid "UFS volume"
+msgstr "Том UFS"
+
+#: ../core/volumes.cc:66
+msgid "HP-UX HFS volume"
+msgstr "Том HP-UX HFS"
+
+#: ../core/volumes.cc:67
+msgid "VxFS volume"
+msgstr "Том VxFS"
+
+#: ../core/volumes.cc:68
+msgid "FFS volume"
+msgstr "Том FFS"
+
+#: ../core/volumes.cc:69
+msgid "BeOS BFS volume"
+msgstr "Том BeOS BFS"
+
+#: ../core/volumes.cc:70
+msgid "QNX FS volume"
+msgstr "Том QNX FS"
+
+#: ../core/volumes.cc:71
+msgid "MacOS MFS volume"
+msgstr "Том MacOS MFS"
+
+#: ../core/volumes.cc:72
+msgid "MacOS HFS+ volume"
+msgstr "Том MacOS HFS+"
+
+#: ../core/volumes.cc:73
+msgid "MacOS HFS volume"
+msgstr "Том MacOS HFS"
+
+#: ../core/volumes.cc:74
+msgid "MacOS APFS volume"
+msgstr "Том MacOS APFS"
+
+#: ../core/volumes.cc:75
+msgid "Linux Unified Key Setup volume"
+msgstr "Том Linux Unified Key Setup (LUKS)"
+
+#: ../core/volumes.cc:76
+msgid "Linux swap volume"
+msgstr "Раздел подкачки Linux"
+
+#: ../core/volumes.cc:316
+msgid "Extended Attributes"
+msgstr "Расширенные атрибуты"
+
+#: ../core/volumes.cc:318
+msgid "4GB+ files"
+msgstr "Файлы более 4 ГБ"
+
+#: ../core/volumes.cc:320
+msgid "16TB+ files"
+msgstr "Файлы более 16 ТБ"
+
+#: ../core/volumes.cc:322
+msgid "directories with 65000+ subdirs"
+msgstr "Каталоги с более чем 65000 подкаталогов"
+
+#: ../core/volumes.cc:324
+msgid "needs recovery"
+msgstr "требует восстановления"
+
+#: ../core/volumes.cc:326
+msgid "64bit filesystem"
+msgstr "64-битная файловая система"
+
+#: ../core/volumes.cc:328
+msgid "extent-based allocation"
+msgstr "Размещение экстентами"
+
+#: ../core/volumes.cc:336
+msgid "EXT4 volume"
+msgstr "Том EXT4"
+
+#: ../core/volumes.cc:342
+msgid "EXT3 volume"
+msgstr "Том EXT3"
+
+#: ../core/volumes.cc:371
+msgid "Encrypted volume"
+msgstr "Зашифрованный том"
+
+#: ../core/volumes.cc:646
+msgid "Contains a bootable Mac OS installation"
+msgstr "Содержит загрузочную установку Mac OS"
+
+#: ../core/volumes.cc:648
+msgid "Contains a bootable Mac OS X installation"
+msgstr "Содержит загрузочную установку Mac OS X"
+
+#: ../core/volumes.cc:1171
+msgid "initialized volume"
+msgstr "инициализированный том"
+
+#: ../gui/print-gui.cc:191
+msgid "configuration"
+msgstr "конфигурация"
+
+#: ../gui/print-gui.cc:207
+msgid "resources"
+msgstr "ресурсы"
+
+#: ../gui/print-gui.cc:219
+msgid "this device hasn't been claimed\n"
+msgstr "это устройство не занято драйвером\n"
+
+#: ../gui/print-gui.cc:222
+msgid "this device has been disabled\n"
+msgstr "это устройство отключено\n"
+
+#: ../lshw.cc:24
+#, c-format
+msgid "usage: %s [-format] [-options ...]\n"
+msgstr "использование: %s [-формат] [-параметры ...]\n"
+
+#: ../lshw.cc:25
+#, c-format
+msgid "       %s -version\n"
+msgstr "       %s -version\n"
+
+#: ../lshw.cc:27
+#, c-format
+msgid "\t-version        print program version (%s)\n"
+msgstr "\t-version        показать версию программы (%s)\n"
+
+#: ../lshw.cc:28
+#, c-format
+msgid "\nformat can be\n"
+msgstr "\nформат:\n"
+
+#: ../lshw.cc:29
+#, c-format
+msgid "\t-html           output hardware tree as HTML\n"
+msgstr "\t-html           вывести дерево оборудования в HTML\n"
+
+#: ../lshw.cc:30
+#, c-format
+msgid "\t-xml            output hardware tree as XML\n"
+msgstr "\t-xml            вывести дерево оборудования в XML\n"
+
+#: ../lshw.cc:31
+#, c-format
+msgid "\t-json           output hardware tree as a JSON object\n"
+msgstr "\t-json           вывести дерево оборудования как объект JSON\n"
+
+#: ../lshw.cc:32
+#, c-format
+msgid "\t-short          output hardware paths\n"
+msgstr "\t-short          вывести пути к оборудованию\n"
+
+#: ../lshw.cc:33
+#, c-format
+msgid "\t-businfo        output bus information\n"
+msgstr "\t-businfo        вывести адреса на шинах\n"
+
+#: ../lshw.cc:35
+#, c-format
+msgid "\t-X              use graphical interface\n"
+msgstr "\t-X              графический интерфейс\n"
+
+#: ../lshw.cc:36
+#, c-format
+msgid "\noptions can be\n"
+msgstr "\nпараметры:\n"
+
+#: ../lshw.cc:38
+#, c-format
+msgid "\t-dump filename  display output and dump collected information into a file (SQLite database)\n"
+msgstr "\t-dump файл      вывести результат и сохранить собранные сведения в файл (база SQLite)\n"
+
+#: ../lshw.cc:40
+#, c-format
+msgid "\t-class CLASS    only show a certain class of hardware\n"
+msgstr "\t-class КЛАСС    показать только оборудование указанного класса\n"
+
+#: ../lshw.cc:41
+#, c-format
+msgid "\t-C CLASS        same as '-class CLASS'\n"
+msgstr "\t-C КЛАСС        то же, что '-class КЛАСС'\n"
+
+#: ../lshw.cc:42
+#, c-format
+msgid "\t-c CLASS        same as '-class CLASS'\n"
+msgstr "\t-c КЛАСС        то же, что '-class КЛАСС'\n"
+
+#: ../lshw.cc:44
+#, c-format
+msgid "\t-disable TEST   disable a test (like pci, isapnp, cpuid, etc.)\n"
+msgstr "\t-disable ТЕСТ   отключить проверку (pci, isapnp, cpuid и т. д.)\n"
+
+#: ../lshw.cc:46
+#, c-format
+msgid "\t-enable TEST    enable a test (like pci, isapnp, cpuid, etc.)\n"
+msgstr "\t-enable ТЕСТ    включить проверку (pci, isapnp, cpuid и т. д.)\n"
+
+#: ../lshw.cc:47
+#, c-format
+msgid "\t-quiet          don't display status\n"
+msgstr "\t-quiet          не показывать ход работы\n"
+
+#: ../lshw.cc:48
+#, c-format
+msgid "\t-sanitize       sanitize output (remove sensitive information like serial numbers, etc.)\n"
+msgstr "\t-sanitize       обезличить вывод (убрать серийные номера и другие личные сведения)\n"
+
+#: ../lshw.cc:49
+#, c-format
+msgid "\t-numeric        output numeric IDs (for PCI, USB, etc.)\n"
+msgstr "\t-numeric        выводить числовые ID (для PCI, USB и т. д.)\n"
+
+#: ../lshw.cc:50
+#, c-format
+msgid "\t-notime         exclude volatile attributes (timestamps) from output\n"
+msgstr "\t-notime         не выводить изменчивые атрибуты (отметки времени)\n"
+
+#: ../lshw.cc:126
+#, c-format
+msgid "the latest version is %s\n"
+msgstr "последняя версия: %s\n"
+
+#: ../lshw.cc:228
+#, c-format
+msgid "WARNING: you should run this program as super-user.\n"
+msgstr "ВНИМАНИЕ: эту программу следует запускать от имени суперпользователя.\n"
+
+#: ../lshw.cc:259
+#, c-format
+msgid "WARNING: output may be incomplete or inaccurate, you should run this program as super-user.\n"
+msgstr "ВНИМАНИЕ: сведения могут быть неполными или неточными, запускайте эту программу от имени суперпользователя.\n"
