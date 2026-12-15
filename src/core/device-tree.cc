@@ -371,6 +371,16 @@ static void scan_devtree_cpu(hwNode & core)
         hw::strip(get_string(basepath + "/device_type")) != "cpu")
         break;                                    // oops, not a CPU!
 
+      // /cpus also holds nodes that describe the CPUs without being one, such
+      // as cpu-map and idle-states on ARM. They have neither device_type nor
+      // reg, which every CPU node has: skip them instead of listing them as
+      // disabled CPUs.
+      if (!exists(basepath + "/device_type") && !exists(basepath + "/reg"))
+      {
+        free(namelist[i]);
+        continue;
+      }
+
       cpu.setDescription("CPU");
       set_cpu(cpu, currentcpu++, basepath);
 
